@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "living_canopy",
+  "version": "${version}",
+  "name": "Living Canopy",
+  "description": "Vanilla trees get a full life cycle: seed, sapling, young, mature, ancient, dying, snag, fallen log, humus.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.livingcanopy.LivingCanopy"],
+    "client": ["com.livingcanopy.LivingCanopyClient"]
+  },
+  "mixins": ["living_canopy.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

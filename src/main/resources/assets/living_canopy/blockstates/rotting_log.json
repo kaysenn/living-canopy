@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "axis=y,decay=0": {
+      "model": "living_canopy:block/rotting_log_0"
+    },
+    "axis=z,decay=0": {
+      "model": "living_canopy:block/rotting_log_0_horizontal",
+      "x": 90
+    },
+    "axis=x,decay=0": {
+      "model": "living_canopy:block/rotting_log_0_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,decay=1": {
+      "model": "living_canopy:block/rotting_log_1"
+    },
+    "axis=z,decay=1": {
+      "model": "living_canopy:block/rotting_log_1_horizontal",
+      "x": 90
+    },
+    "axis=x,decay=1": {
+      "model": "living_canopy:block/rotting_log_1_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,decay=2": {
+      "model": "living_canopy:block/rotting_log_2"
+    },
+    "axis=z,decay=2": {
+      "model": "living_canopy:block/rotting_log_2_horizontal",
+      "x": 90
+    },
+    "axis=x,decay=2": {
+      "model": "living_canopy:block/rotting_log_2_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,decay=3": {
+      "model": "living_canopy:block/rotting_log_3"
+    },
+    "axis=z,decay=3": {
+      "model": "living_canopy:block/rotting_log_3_horizontal",
+      "x": 90
+    },
+    "axis=x,decay=3": {
+      "model": "living_canopy:block/rotting_log_3_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

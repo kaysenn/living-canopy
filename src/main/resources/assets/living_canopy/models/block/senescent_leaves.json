@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "living_canopy:block/senescent_leaves"
+  }
+}
